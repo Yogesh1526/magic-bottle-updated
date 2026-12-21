@@ -1,0 +1,3 @@
+Put the delivery platform logos here (SVG not needed: .png or .jpg is fine):
+swiggy.png, zomato.png, toing.png, ownly.png, magicpin.png
+They appear on the website automatically.

@@ -1,45 +1,32 @@
-# Magic Bottle Milkshakes website
+# The Magic Bottle: franchise website
 
-Static website (HTML + CSS + JS). No build step and no server needed.
+Static website (HTML + CSS + JS). No build step and no server needed. Content is from "Home Page - TMB Website.docx".
 
 ## Files
-- `index.html`: page content
-- `styles.css`: design. Brand colours are at the top under `:root`
-- `script.js`: **edit the top of this file**: phone, WhatsApp, email, Swiggy/Zomato/Instagram/Facebook links, and the shake **menu**
-- `assets/logo.png`: your logo (from TMBNEWLOGO PDF); `assets/favicon.png`: browser tab icon
-- `assets/fonts/`: Barlow Condensed (headings, matches "MILKSHAKES" in the logo) and Figtree (body text), both self-hosted, free under the SIL Open Font License
+- `index.html`: all page text
+- `styles.css`: design (brand colours at the top under `:root`)
+- `script.js`: **edit the top of this file** (`SITE`): WhatsApp, phone, email, social links, owner videos, food photos
+- `assets/logo.png`, `assets/favicon.png`: logo
+- `assets/fonts/`: Bricolage Grotesque (headings) and Plus Jakarta Sans (text), self-hosted, SIL Open Font License. Same pairing as bharatevent.com
 
 ## Preview
 Double-click `index.html`.
 
-## Fill in before going live
-In `script.js` → `SITE`:
-- [ ] `whatsapp` (digits only, e.g. 919876543210), `phone`, `email`
-- [ ] `swiggy`, `zomato` restaurant links (until set, order buttons scroll to the contact form)
-- [ ] `instagram`, `facebook` (links are hidden until set)
+## Fill in before going live (all in `script.js` → `SITE`)
+- [ ] `whatsapp`: digits only, e.g. 919876543210 (the enquiry form sends to this number)
+- [ ] `phone`, `email`
+- [ ] `instagram`, `facebook`, `youtube` (hidden until set)
+- [ ] `reviews`: real partner/customer reviews for the sliding review section (placeholders until set)
+- [ ] `videos`: 3 YouTube links + owner name and kitchen location (placeholders until set)
+- [ ] `photos`: KitKat Crunch Shake, Garlic Melt Burger, Garlic Loaded Fries photos, e.g. `assets/food/burger.jpg` (illustrations until set)
 
-In `script.js` → `SITE`, also:
-- [ ] `offer`: your current offer for the top strip ('' hides it)
-- [ ] `ratings`: your Swiggy / Zomato / Google ratings (`show: false` hides the row)
-- [ ] `brochure`: put your PDF in `assets/` and set e.g. `'assets/franchise-brochure.pdf'`
-
-In `script.js` → `REVIEWS`:
-- [ ] Paste 3 real customer reviews (until then, placeholder slots show)
-
-In `script.js` → `MENU`:
-- [ ] Your real shake list and prices (`price: '149'` shows ₹149). The current list is a sample.
-- [ ] `best: true` on up to 4 shakes for the "Most ordered" row
-- [ ] Product photos: save square photos in `assets/shakes/` and add `photo: 'assets/shakes/chocolate.jpg'` to the shake. Until then a drawn bottle in the shake's colour is shown.
-
-In `index.html` (search for `[`):
-- [ ] Bottle sizes, delivery hours
-- [ ] Kitchen locations
-- [ ] Franchise: space needed, time to open, investment
-- [ ] FAQ answers marked with [ ]
-- [ ] "Our story": your real founding story and founder name (the opening line is suggested copy, change it if it doesn't fit)
-- [ ] Head office address, FSSAI licence number
+## Delivery platform logos
+Save the official logo files in `assets/platforms/` with these names (`.svg`, `.png`, `.webp` or `.jpg`):
+`swiggy`, `zomato`, `toing`, `ownly`, `magicpin`. Example: `assets/platforms/swiggy.svg`.
+They appear automatically; a missing file shows the platform name instead.
+Use each platform's official logo from its brand/press kit or restaurant partner portal, and follow its brand guidelines.
 
 ## Deploy (cPanel / Sitepex)
 1. cPanel → File Manager → the domain's `public_html`.
-2. Upload `index.html`, `styles.css`, `script.js`, and the `assets` folder (with `logo.png`, `favicon.png`, `fonts/`).
+2. Upload `index.html`, `styles.css`, `script.js` and the `assets` folder.
 3. Run AutoSSL and turn on Force HTTPS for the domain.
