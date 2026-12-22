@@ -15,13 +15,6 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <div class="offer">
-    <ul class="wrap offer-list">
-      <li>FOFO franchise model</li>
-      <li>0% lifetime royalty</li>
-      <li>Compact kitchen setup</li>
-    </ul>
-  </div>
 
   <header class="site-header">
     <div class="wrap header-row">
@@ -44,42 +37,59 @@
 
   <main id="main">
     <!-- HERO -->
-    <section class="hero" id="top">
-      <div class="wrap hero-grid">
+    <section class="hero" id="top" aria-label="The Magic Bottle cloud kitchen franchise">
+      <div class="hero-slides" id="hero-slides" aria-hidden="true">
+        <picture class="hero-slide is-active" style="--slide-bg:#FDE3CF">
+          <source media="(max-width: 1100px)" srcset="assets/img/hero-2-tall.webp" />
+          <img src="assets/img/hero-2-wide.webp" alt="" width="1672" height="941" fetchpriority="high" />
+        </picture>
+        <picture class="hero-slide" style="--slide-bg:#F9BF38">
+          <source media="(max-width: 1100px)" srcset="assets/img/hero-1-tall.webp" />
+          <img src="assets/img/hero-1-wide.webp" alt="" width="1672" height="941" loading="lazy" />
+        </picture>
+      </div>
+      <div class="wrap hero-inner">
         <div class="hero-copy">
-          <h1>Your cloud kitchen. Our business system.</h1>
-          <p class="hero-sub">A stronger way to start your own delivery&#8209;first food business.</p>
+          <ul class="hero-badges" aria-label="Franchise highlights">
+            <li>FOFO franchise model</li>
+            <li>0% lifetime royalty</li>
+            <li>Compact kitchen setup</li>
+          </ul>
+          <p class="hero-kicker">Your Cloud Kitchen. Our Business System.</p>
+          <h1>A stronger way to start your food business.</h1>
           <p class="lead">Build your own cloud kitchen with a complete business setup, a carefully curated food menu, technology integration, marketing assistance and ongoing operational guidance.</p>
           <p class="lead">You don't need to build a food brand from scratch. Start with an established concept and a team that understands the food business.</p>
           <div class="hero-actions">
-            <a class="btn btn-milk" href="#contact" data-interest="Get latest franchise details">Get franchise details</a>
-            <a class="btn btn-outline-light" href="#contact" data-interest="Request a callback">Request a callback</a>
+            <a class="btn" href="#contact" data-interest="Get latest franchise details">Get franchise details</a>
+            <a class="btn btn-ghost-dark" href="#contact" data-interest="Request a callback">Request a callback</a>
           </div>
         </div>
-
-        <div class="rail" aria-hidden="true">
+      </div>
+      <div class="hero-rail-wrap wrap" aria-hidden="true">
+        <div class="rail">
           <div class="rail-bar"></div>
           <div class="ticket t1">
-            <div class="t-head"><span>KOT 0518</span><span>Bottle 500ml</span></div>
-            <div class="t-line">2 × KitKat crunch shake</div>
+            <div class="t-head"><span>KOT 0518</span><span>500ml</span></div>
+            <div class="t-line">2 × KitKat shake</div>
             <div class="t-line">1 × Cold coffee</div>
             <div class="t-foot"><span>Swiggy</span><span>out in 6 min</span></div>
           </div>
           <div class="ticket t2">
             <div class="t-head"><span>KOT 0519</span><span>Combo</span></div>
-            <div class="t-line">1 × Garlic melt burger</div>
-            <div class="t-line">1 × Garlic loaded fries</div>
-            <div class="t-line">1 × Belgian choco shake</div>
+            <div class="t-line">1 × Garlic burger</div>
+            <div class="t-line">1 × Loaded fries</div>
+            <div class="t-line">1 × Choco shake</div>
             <div class="t-foot"><span>Zomato</span><span>out in 9 min</span></div>
           </div>
           <div class="ticket t3">
             <div class="t-head"><span>KOT 0520</span><span>Snacks</span></div>
             <div class="t-line">1 × Paneer wrap</div>
-            <div class="t-line">1 × Momos (8 pc)</div>
+            <div class="t-line">1 × Momos 8 pc</div>
             <div class="t-foot"><span>Magicpin</span><span>out in 7 min</span></div>
           </div>
         </div>
       </div>
+      <div class="hero-progress" id="hero-dots" role="tablist" aria-label="Choose banner"></div>
       <svg class="drip" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
         <path d="M0 0h1440v34c-34 0-40 22-62 22s-24-22-58-22c-30 0-36 46-60 46s-28-46-60-46H1080c-30 0-34 30-58 30s-30-30-62-30H840c-30 0-34 52-58 52s-30-52-62-52H560c-32 0-36 26-60 26s-30-26-62-26H300c-30 0-36 40-60 40s-30-40-62-40H90c-30 0-34 20-50 20S12 34 0 34z" />
       </svg>
@@ -88,10 +98,9 @@
     <!-- PROOF -->
     <section class="section proof" id="about">
       <div class="wrap proof-grid">
-        <div class="proof-figure">
-          <p class="big-number">800,000+</p>
-          <p class="big-label">shakes and snacks served in the past year<sup>*</sup></p>
-        </div>
+        <figure class="proof-figure">
+          <img src="assets/img/served-800000.webp" alt="800,000+ shakes and snacks served in the past year" width="1400" height="933" loading="lazy" />
+        </figure>
         <div>
           <h2>One growing food brand, since 2017.</h2>
           <p>A food business is built one customer experience at a time. At The Magic Bottle, our journey is driven by a passion for great food, signature beverages and customer satisfaction.</p>
@@ -104,11 +113,25 @@
 
     <!-- PROBLEM -->
     <section class="section section-pink" id="start">
-      <div class="wrap two-col">
-        <h2>What if you could start a food business without building everything from zero?</h2>
-        <div>
-          <p class="lead-dark">Starting independently means figuring out everything yourself: choosing the right location, designing your menu, managing food costs, hiring staff, building a brand and generating online orders.</p>
-          <p>With The Magic Bottle, you get a structured business system and guidance at every important stage.</p>
+      <div class="wrap start-grid">
+        <figure class="start-media">
+          <img src="assets/img/start-food-business.webp" alt="A person at a laptop thinking about location, menu, costs, staff, branding and online orders" width="1500" height="750" loading="lazy" />
+        </figure>
+        <div class="start-copy">
+          <h2>What if you could start a food business without building everything from zero?</h2>
+          <p>Starting independently means figuring out everything yourself:</p>
+          <ul class="worry-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zM12 12.2a2.7 2.7 0 1 0 0-5.4 2.7 2.7 0 0 0 0 5.4z"/></svg>Choosing the right location</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l2 2v16H5V5zM9 9h6M9 13h6M9 17h4"/></svg>Designing your menu</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9 8h6M9 11h6M13 8c0 4-4 4-4 4l5 5"/></svg>Managing food costs</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 14.3c.6-.2 1.3-.3 2-.3 3.3 0 6 2.7 6 6"/></svg>Hiring staff</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l7 5V5L6 10zM17 9a4 4 0 0 1 0 6M19.5 6.5a8 8 0 0 1 0 11"/></svg>Building a brand</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2"/></svg>Generating online orders</li>
+          </ul>
+          <div class="answer-card">
+            <span class="answer-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <p>With The Magic Bottle, you get a structured business system and guidance at every important stage.</p>
+          </div>
           <a class="btn" href="#support">See what you get</a>
         </div>
       </div>
@@ -119,14 +142,14 @@
       <div class="wrap">
         <h2>What you get with The Magic Bottle</h2>
         <ul class="features">
-          <li><h3>Complete kitchen setup</h3><p>Essential kitchen equipment, infrastructure and initial setup assistance to get your business started.</p></li>
-          <li><h3>Location analysis</h3><p>We evaluate potential locations and help identify suitable areas based on local demand, competition and delivery potential before franchise approval.</p></li>
-          <li><h3>Menu engineering &amp; costing</h3><p>A carefully selected menu, standardised recipes, product guidance and pricing strategy.</p></li>
-          <li><h3>Swiggy &amp; Zomato integration</h3><p>Assistance with online restaurant setup, listing, menu configuration and platform optimisation.</p></li>
-          <li><h3>Branding &amp; marketing support</h3><p>Brand identity, product photography, creative content, promotional planning and marketing guidance.</p></li>
-          <li><h3>Technology &amp; billing system</h3><p>Technology integration and billing support to help streamline daily operations.</p></li>
-          <li><h3>Staff training &amp; SOPs</h3><p>Operational training, standard operating procedures and staff hiring guidance.</p></li>
-          <li><h3>Ongoing business support</h3><p>Performance reviews, growth planning, product updates and continued business guidance.</p></li>
+          <li><img class="feature-icon" src="assets/img/features/kitchen-setup.webp" alt="" width="420" height="410" loading="lazy" /><h3>Complete kitchen setup</h3><p>Essential kitchen equipment, infrastructure and initial setup assistance to get your business started.</p></li>
+          <li><img class="feature-icon" src="assets/img/features/location-analysis.webp" alt="" width="420" height="410" loading="lazy" /><h3>Location analysis</h3><p>We evaluate potential locations and help identify suitable areas based on local demand, competition and delivery potential before franchise approval.</p></li>
+          <li><img class="feature-icon" src="assets/img/features/menu-engineering.webp" alt="" width="420" height="410" loading="lazy" /><h3>Menu engineering &amp; costing</h3><p>A carefully selected menu, standardised recipes, product guidance and pricing strategy.</p></li>
+          <li><img class="feature-icon" src="assets/img/features/swiggy-zomato.webp" alt="" width="420" height="410" loading="lazy" /><h3>Swiggy &amp; Zomato integration</h3><p>Assistance with online restaurant setup, listing, menu configuration and platform optimisation.</p></li>
+          <li><img class="feature-icon" src="assets/img/features/branding-marketing.webp" alt="" width="420" height="410" loading="lazy" /><h3>Branding &amp; marketing support</h3><p>Brand identity, product photography, creative content, promotional planning and marketing guidance.</p></li>
+          <li><img class="feature-icon" src="assets/img/features/technology-billing.webp" alt="" width="420" height="410" loading="lazy" /><h3>Technology &amp; billing system</h3><p>Technology integration and billing support to help streamline daily operations.</p></li>
+          <li><img class="feature-icon" src="assets/img/features/staff-training.webp" alt="" width="420" height="410" loading="lazy" /><h3>Staff training &amp; SOPs</h3><p>Operational training, standard operating procedures and staff hiring guidance.</p></li>
+          <li><img class="feature-icon" src="assets/img/features/business-support.webp" alt="" width="420" height="410" loading="lazy" /><h3>Ongoing business support</h3><p>Performance reviews, growth planning, product updates and continued business guidance.</p></li>
         </ul>
       </div>
     </section>
@@ -134,26 +157,37 @@
     <!-- WHY CLOUD KITCHEN -->
     <section class="section section-choc" id="cloud-kitchen">
       <div class="wrap">
-        <div class="two-col">
-          <div>
-            <h2>Why a cloud kitchen instead of a traditional restaurant?</h2>
-            <p>A traditional dine-in restaurant needs a customer-facing space, interiors, furniture, service staff and often an expensive commercial location.</p>
-            <p>A cloud kitchen follows a different approach: focus on food preparation, online visibility and delivery.</p>
-            <div class="sqft">
-              <span class="sqft-num">~100</span>
-              <span class="sqft-label">sq. ft. of kitchen space to start</span>
-            </div>
+        <div class="ck-head">
+          <h2>Why a cloud kitchen instead of a traditional restaurant?</h2>
+          <p>A cloud kitchen follows a different approach: focus on food preparation, online visibility and delivery.</p>
+        </div>
+        <div class="compare">
+          <div class="compare-card compare-old">
+            <p class="compare-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6"/></svg>Traditional dine-in restaurant</p>
+            <p class="compare-intro">Needs all of this before the first order:</p>
+            <ul class="x-list">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>A customer-facing space</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Interiors and furniture</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Service staff</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Often an expensive commercial location</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Walk-in customers to keep it running</li>
+            </ul>
           </div>
-          <div>
+          <div class="compare-vs" aria-hidden="true">vs</div>
+          <div class="compare-card compare-new">
+            <div class="compare-top">
+              <p class="compare-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 13a4 4 0 0 1 1-7.9A5 5 0 0 1 17 5.1 4 4 0 0 1 18 13v7H6zM6 16h12"/></svg>The Magic Bottle cloud kitchen</p>
+              <div class="sqft"><span class="sqft-num">~100</span><span class="sqft-label">sq. ft. to start</span></div>
+            </div>
             <h3>A smarter, delivery-first business model</h3>
-            <ul class="ticks">
-              <li>Start with a compact kitchen space of approximately 100 sq. ft.</li>
-              <li>Avoid the expense of a dine-in area, furniture and elaborate interiors.</li>
-              <li>Reduce front-of-house staffing requirements.</li>
-              <li>Operate without depending on walk-in customers.</li>
-              <li>Reach customers through online food delivery platforms.</li>
-              <li>Manage a focused QSR menu with streamlined inventory.</li>
-              <li>Choose operating hours according to your business plan and local requirements.</li>
+            <ul class="v-list">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Start with a compact kitchen space of approximately 100 sq. ft.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Avoid the expense of a dine-in area, furniture and elaborate interiors.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Reduce front-of-house staffing requirements.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Operate without depending on walk-in customers.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Reach customers through online food delivery platforms.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Manage a focused QSR menu with streamlined inventory.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Choose operating hours according to your business plan and local requirements.</li>
             </ul>
           </div>
         </div>
@@ -164,27 +198,47 @@
     <!-- RESPONSIBILITIES -->
     <section class="section" id="roles">
       <div class="wrap">
-        <div class="section-head">
-          <h2>You focus on running your kitchen. We help you build the business.</h2>
-          <p>More than a franchise: a complete business support system. From menu planning to marketing guidance, we help simplify the important parts of setting up and operating your cloud kitchen.</p>
+        <div class="roles-top">
+          <img class="roles-banner" src="assets/img/focus-on-kitchen.webp" alt="" width="1600" height="800" loading="lazy" />
+          <div>
+            <h2 class="sr-only">You focus on running your kitchen. We help you build the business.</h2>
+            <p class="eyebrow-line">More than a franchise</p>
+            <p class="roles-intro">A complete business support system. From menu planning to marketing guidance, we help simplify the important parts of setting up and operating your cloud kitchen.</p>
+          </div>
         </div>
-        <div class="table-scroll">
-          <table class="plans roles">
-            <caption class="sr-only">Franchise partner responsibilities and The Magic Bottle support</caption>
-            <thead>
-              <tr>
-                <th scope="col">Your responsibilities</th>
-                <th scope="col" class="featured">Our support</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>Arrange the approved kitchen location</td><td class="featured">Location analysis and approval</td></tr>
-              <tr><td>Recruit and manage kitchen staff</td><td class="featured">Hiring guidance and staff training</td></tr>
-              <tr><td>Handle daily kitchen operations</td><td class="featured">SOPs and operational guidance</td></tr>
-              <tr><td>Maintain hygiene and product quality</td><td class="featured">Standardised recipes and quality guidance</td></tr>
-              <tr><td>Manage day-to-day business</td><td class="featured">Technology and performance support</td></tr>
-            </tbody>
-          </table>
+        <div class="split" role="table" aria-label="Your responsibilities and our support">
+          <div class="split-head" role="row">
+            <span class="pill pill-choc" role="columnheader">Your responsibilities</span>
+            <span aria-hidden="true"></span>
+            <span class="pill pill-red" role="columnheader">Our support</span>
+          </div>
+          <ul class="split-list">
+            <li class="split-row">
+              <div class="split-you"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zM12 12.2a2.7 2.7 0 1 0 0-5.4 2.7 2.7 0 0 0 0 5.4z"/></svg></span>Arrange the approved kitchen location</div>
+              <span class="split-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              <div class="split-we"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Location analysis and approval</div>
+            </li>
+            <li class="split-row">
+              <div class="split-you"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 14.3c.6-.2 1.3-.3 2-.3 3.3 0 6 2.7 6 6"/></svg></span>Recruit and manage kitchen staff</div>
+              <span class="split-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              <div class="split-we"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Hiring guidance and staff training</div>
+            </li>
+            <li class="split-row">
+              <div class="split-you"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l2 2v16H5V5zM9 9h6M9 13h6M9 17h4"/></svg></span>Handle daily kitchen operations</div>
+              <span class="split-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              <div class="split-we"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>SOPs and operational guidance</div>
+            </li>
+            <li class="split-row">
+              <div class="split-you"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 13a4 4 0 0 1 1-7.9A5 5 0 0 1 17 5.1 4 4 0 0 1 18 13v7H6zM6 16h12"/></svg></span>Maintain hygiene and product quality</div>
+              <span class="split-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              <div class="split-we"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Standardised recipes and quality guidance</div>
+            </li>
+            <li class="split-row">
+              <div class="split-you"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2"/></svg></span>Manage day-to-day business</div>
+              <span class="split-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              <div class="split-we"><span class="split-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Technology and performance support</div>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
@@ -192,46 +246,51 @@
     <!-- FOOD -->
     <section class="section section-pink" id="food">
       <div class="wrap">
-        <div class="section-head">
+        <div class="center-head">
           <h2>Great food is at the heart of our brand.</h2>
           <p>The Magic Bottle brings together signature beverages, indulgent desserts and popular fast-food favourites. These are our three hero products.</p>
         </div>
-        <ul class="best-grid heroes">
-          <li class="best-card">
-            <div class="best-media" style="--tint:#8A5234" data-photo="kitkat"><!-- art inserted by script.js --></div>
-            <div class="best-body"><h3>KitKat Crunch Shake</h3><p>An indulgent shake experience made for chocolate and crunch lovers.</p></div>
+        <ul class="dish-grid">
+          <li class="dish">
+            <div class="dish-media"><img src="assets/img/kitkat-crunch-shake.webp" alt="KitKat Crunch Shake" width="800" height="800" loading="lazy" /><span class="dish-tag">Signature shake</span></div>
+            <div class="dish-body"><h3>KitKat Crunch Shake</h3><p>An indulgent shake experience made for chocolate and crunch lovers.</p></div>
           </li>
-          <li class="best-card">
-            <div class="best-media" style="--tint:#E2A24C" data-photo="burger"></div>
-            <div class="best-body"><h3>Garlic Melt Burger</h3><p>A flavour-packed burger prepared with fresh buns, quality ingredients and generous fillings.</p></div>
+          <li class="dish">
+            <div class="dish-media"><img src="assets/img/garlic-melt-burger.webp" alt="Garlic Melt Burger" width="800" height="800" loading="lazy" /><span class="dish-tag">Hero burger</span></div>
+            <div class="dish-body"><h3>Garlic Melt Burger</h3><p>A flavour-packed burger prepared with fresh buns, quality ingredients and generous fillings.</p></div>
           </li>
-          <li class="best-card">
-            <div class="best-media" style="--tint:#F2C14E" data-photo="fries"></div>
-            <div class="best-body"><h3>Garlic Loaded Fries</h3><p>A delicious loaded snack made for those who love bold flavours.</p></div>
+          <li class="dish">
+            <div class="dish-media"><img src="assets/img/garlic-loaded-fries.webp" alt="Garlic Loaded Fries" width="800" height="800" loading="lazy" /><span class="dish-tag">Loaded snack</span></div>
+            <div class="dish-body"><h3>Garlic Loaded Fries</h3><p>A delicious loaded snack made for those who love bold flavours.</p></div>
           </li>
         </ul>
-        <div class="menu-also">
-          <p>Our menu also includes</p>
-          <ul class="chips">
-            <li>Signature cold coffee</li><li>Paneer wraps</li><li>Burgers</li><li>Momos</li><li>Fries</li><li>Desserts</li>
-          </ul>
+        <div class="menu-band">
+          <p class="menu-band-title">One brand. Multiple cravings.</p>
+          <div class="menu-also">
+            <p>Our menu also includes</p>
+            <ul class="chips">
+              <li>Signature cold coffee</li><li>Paneer wraps</li><li>Burgers</li><li>Momos</li><li>Fries</li><li>Desserts</li>
+            </ul>
+          </div>
         </div>
-        <p class="banner-line banner-dark">One brand. Multiple cravings.</p>
       </div>
     </section>
 
     <!-- QUALITY -->
     <section class="section" id="quality">
-      <div class="wrap two-col">
-        <div>
+      <div class="wrap">
+        <div class="center-head">
           <h2>Our commitment to taste &amp; quality</h2>
           <p>At The Magic Bottle, product quality and consistency are central to our food philosophy.</p>
         </div>
-        <dl class="spec">
-          <div><dt>Signature milkshakes</dt><dd>Our shakes are made using pure ice cream, not frozen dessert. We focus on rich taste and quality ingredients, without added sugar or artificial colours in our shake recipes.</dd></div>
-          <div><dt>Our own food sauces</dt><dd>We develop our own food sauces and flavour combinations using carefully selected spices and ingredients.</dd></div>
-          <div><dt>Fresh &amp; flavourful burgers</dt><dd>Fresh buns, carefully selected ingredients and generous fillings come together to create a satisfying burger experience.</dd></div>
-        </dl>
+        <div class="quality-grid">
+          <img class="quality-img" src="assets/img/taste-quality.webp" alt="Magic Bottle burger, shakes, sandwich, wraps, pasta, wedges and momos" width="1400" height="788" loading="lazy" />
+          <ul class="quality-list">
+            <li><span class="q-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1.5 14h-9zM5 7h14M9 3l1 4M14 11h-4"/></svg></span><div><h3>Signature milkshakes</h3><p>Our shakes are made using pure ice cream, not frozen dessert. We focus on rich taste and quality ingredients, without added sugar or artificial colours in our shake recipes.</p></div></li>
+            <li><span class="q-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4v3l2 3v13H8V8l2-3zM8 12h8"/></svg></span><div><h3>Our own food sauces</h3><p>We develop our own food sauces and flavour combinations using carefully selected spices and ingredients.</p></div></li>
+            <li><span class="q-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 5 0 0 1 16 0zM3 14h18M4 17h16a0 0 0 0 1 0 0 3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z"/></svg></span><div><h3>Fresh &amp; flavourful burgers</h3><p>Fresh buns, carefully selected ingredients and generous fillings come together to create a satisfying burger experience.</p></div></li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -286,7 +345,10 @@
     <!-- WHY CHOOSE -->
     <section class="section section-choc" id="why">
       <div class="wrap two-col">
-        <h2>Why entrepreneurs choose The Magic Bottle</h2>
+        <div>
+          <h2>Why entrepreneurs choose The Magic Bottle</h2>
+          <img class="side-img" src="assets/img/why-choose.webp" alt="The Magic Bottle team welcoming a new franchise partner" width="1000" height="1000" loading="lazy" />
+        </div>
         <div>
           <ul class="ticks">
             <li>Food and hospitality experience since 2017.</li>
@@ -370,43 +432,103 @@
     <!-- FAQ -->
     <section class="section section-pink" id="faq">
       <div class="wrap faq-wrap">
-        <h2>Frequently asked questions</h2>
+        <div class="faq-side">
+          <h2>Frequently asked questions</h2>
+          <p class="faq-lead">Answers to what most people ask before starting a Magic Bottle cloud kitchen.</p>
+          <img class="faq-img" src="assets/img/faq.webp" alt="" width="900" height="507" loading="lazy" />
+          <div class="faq-help">
+            <p class="faq-help-title">Still have a question?</p>
+            <p>Talk to our franchise team directly.</p>
+            <div class="faq-help-actions">
+              <a class="btn btn-small btn-wa" href="#" data-contact="whatsapp"><svg class="wa-ic" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3.5C9 3.5 3.4 8.9 3.4 15.6c0 2.4.7 4.6 2 6.5L4 28.5l6.6-1.7c1.7.9 3.5 1.3 5.4 1.3 7 0 12.6-5.4 12.6-12.1S23 3.5 16 3.5z"/><path fill="#1F9D55" d="M12.1 9.4c-.4 0-1 .1-1.4.7-.5.6-1.3 1.6-1.1 3.2.3 2 1.7 4.4 4.2 6.4 2.4 2 5 3 6.6 2.9 1.4-.1 2.3-1 2.6-1.7.2-.5.2-1 .1-1.2-.1-.2-.4-.4-.8-.6l-2.3-1.1c-.4-.2-.8-.1-1 .2l-.9 1.2c-.2.2-.5.3-.8.2-1-.4-2-1-2.9-1.8-.8-.7-1.4-1.6-1.8-2.4-.1-.3 0-.6.2-.8l.7-.9c.2-.3.3-.6.2-.9l-1-2.5c-.2-.5-.5-.7-.9-.7h-.7z"/></svg>Chat on WhatsApp</a>
+              <a class="btn btn-small btn-ghost" href="#contact" data-interest="Request a callback">Request a callback</a>
+            </div>
+          </div>
+        </div>
         <div class="faq">
-          <details><summary>Do I need prior food business experience?</summary><p>Prior food business experience is not essential. We provide operational guidance, training and SOPs to help you understand the business. You will still need to manage your kitchen and team effectively.</p></details>
-          <details><summary>How much space is required?</summary><p>Our cloud kitchen model is designed to operate from approximately 100 sq. ft. of dedicated kitchen space, subject to location approval and operational requirements.</p></details>
-          <details><summary>Is this a dine-in restaurant franchise?</summary><p>No. The Magic Bottle follows a delivery-first cloud kitchen model focused on online food ordering platforms.</p></details>
-          <details><summary>Do you help with location selection?</summary><p>Yes. We conduct location analysis and help identify suitable areas based on factors such as local demand, competition and delivery potential before approving a franchise location.</p></details>
-          <details><summary>Do you provide kitchen equipment and training?</summary><p>Yes. Our franchise setup includes essential kitchen equipment, setup assistance, technology integration, staff training and operational SOPs, as specified in the selected franchise proposal.</p></details>
-          <details><summary>Do you manage Swiggy and Zomato listings?</summary><p>We assist with online platform onboarding, restaurant listing setup, menu configuration and platform optimisation. Platform approval and ongoing operations remain subject to the respective platform's policies and agreed responsibilities.</p></details>
-          <details><summary>Do you charge royalty?</summary><p>The Magic Bottle franchise model offers 0% lifetime royalty, as specified in the franchise agreement.</p></details>
-          <details><summary>What is the franchise investment?</summary><p>Investment depends on the selected franchise plan, location and operational requirements. Contact our franchise team to receive the latest investment structure and detailed proposal.</p></details>
-          <details><summary>What is included in the franchise support?</summary><p>Support includes business setup, menu engineering, technology, training, marketing guidance, operational SOPs and ongoing support, depending on the selected plan.</p></details>
-          <details><summary>How can I start?</summary><p>Submit your enquiry through our website. Our franchise team will connect with you, understand your preferred location and budget, and guide you through the next steps.</p></details>
+          <details name="faq" open><summary><span>Do I need prior food business experience?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>Prior food business experience is not essential. We provide operational guidance, training and SOPs to help you understand the business. You will still need to manage your kitchen and team effectively.</p></details>
+          <details name="faq"><summary><span>How much space is required?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>Our cloud kitchen model is designed to operate from approximately 100 sq. ft. of dedicated kitchen space, subject to location approval and operational requirements.</p></details>
+          <details name="faq"><summary><span>Is this a dine-in restaurant franchise?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>No. The Magic Bottle follows a delivery-first cloud kitchen model focused on online food ordering platforms.</p></details>
+          <details name="faq"><summary><span>Do you help with location selection?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>Yes. We conduct location analysis and help identify suitable areas based on factors such as local demand, competition and delivery potential before approving a franchise location.</p></details>
+          <details name="faq"><summary><span>Do you provide kitchen equipment and training?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>Yes. Our franchise setup includes essential kitchen equipment, setup assistance, technology integration, staff training and operational SOPs, as specified in the selected franchise proposal.</p></details>
+          <details name="faq"><summary><span>Do you manage Swiggy and Zomato listings?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>We assist with online platform onboarding, restaurant listing setup, menu configuration and platform optimisation. Platform approval and ongoing operations remain subject to the respective platform's policies and agreed responsibilities.</p></details>
+          <details name="faq"><summary><span>Do you charge royalty?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>The Magic Bottle franchise model offers 0% lifetime royalty, as specified in the franchise agreement.</p></details>
+          <details name="faq"><summary><span>What is the franchise investment?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>Investment depends on the selected franchise plan, location and operational requirements. Contact our franchise team to receive the latest investment structure and detailed proposal.</p></details>
+          <details name="faq"><summary><span>What is included in the franchise support?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>Support includes business setup, menu engineering, technology, training, marketing guidance, operational SOPs and ongoing support, depending on the selected plan.</p></details>
+          <details name="faq"><summary><span>How can I start?</span><i class="faq-toggle" aria-hidden="true"></i></summary><p>Submit your enquiry through our website. Our franchise team will connect with you, understand your preferred location and budget, and guide you through the next steps.</p></details>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-row">
-      <div class="footer-brand">
-        <img src="assets/logo.png" alt="The Magic Bottle" width="96" height="100" loading="lazy" />
-        <div>
-          <p class="footer-name">The Magic Bottle™</p>
-          <p>A smarter way to enter the food business.</p>
-          <p>TMB Venture India LLP<br />Pune, Maharashtra, India</p>
+    <svg class="footer-drip" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 70V36c34 0 40-22 62-22s24 22 58 22c30 0 36-36 60-36s28 36 60 36h840c30 0 34-24 58-24s30 24 62 24h120c30 0 34-30 58-30s30 30 62 30h120c32 0 36-20 60-20s30 20 62 20V70z" />
+    </svg>
+
+    <div class="wrap">
+      <div class="footer-cta">
+        <p class="footer-cta-title">Ready to start your cloud kitchen?</p>
+        <div class="footer-cta-actions">
+          <a class="btn btn-small btn-butter" href="#contact" data-interest="Get latest franchise details">Get franchise details</a>
+          <a class="btn btn-small btn-wa" href="#" data-contact="whatsapp"><svg class="wa-ic" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3.5C9 3.5 3.4 8.9 3.4 15.6c0 2.4.7 4.6 2 6.5L4 28.5l6.6-1.7c1.7.9 3.5 1.3 5.4 1.3 7 0 12.6-5.4 12.6-12.1S23 3.5 16 3.5z"/><path fill="#1F9D55" d="M12.1 9.4c-.4 0-1 .1-1.4.7-.5.6-1.3 1.6-1.1 3.2.3 2 1.7 4.4 4.2 6.4 2.4 2 5 3 6.6 2.9 1.4-.1 2.3-1 2.6-1.7.2-.5.2-1 .1-1.2-.1-.2-.4-.4-.8-.6l-2.3-1.1c-.4-.2-.8-.1-1 .2l-.9 1.2c-.2.2-.5.3-.8.2-1-.4-2-1-2.9-1.8-.8-.7-1.4-1.6-1.8-2.4-.1-.3 0-.6.2-.8l.7-.9c.2-.3.3-.6.2-.9l-1-2.5c-.2-.5-.5-.7-.9-.7h-.7z"/></svg>WhatsApp</a>
         </div>
       </div>
-      <ul class="footer-links">
-        <li><a href="#support">Explore the opportunity</a></li>
-        <li><a href="#contact" data-interest="Get latest franchise details">Get franchise details</a></li>
-        <li><a href="#contact">Contact us</a></li>
-        <li><a href="#" data-social="instagram" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="#" data-social="facebook" target="_blank" rel="noopener">Facebook</a></li>
-        <li><a href="#" data-social="youtube" target="_blank" rel="noopener">YouTube</a></li>
-      </ul>
+    </div>
+
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="The Magic Bottle" width="84" height="88" loading="lazy" />
+        <p class="footer-name">The Magic Bottle™</p>
+        <p class="footer-tag">A smarter way to enter the food business.</p>
+        <ul class="footer-badges">
+          <li>FOFO model</li><li>0% lifetime royalty</li><li>~100 sq. ft. kitchen</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Explore">
+        <p class="footer-head">Explore</p>
+        <ul>
+          <li><a href="#support">What you get</a></li>
+          <li><a href="#cloud-kitchen">Why cloud kitchen</a></li>
+          <li><a href="#food">Our food</a></li>
+          <li><a href="#partners">Partner stories</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Franchise">
+        <p class="footer-head">Franchise</p>
+        <ul>
+          <li><a href="#contact" data-interest="Get latest franchise details">Get franchise details</a></li>
+          <li><a href="#contact" data-interest="Request a callback">Request a callback</a></li>
+          <li><a href="#contact" data-interest="Book a kitchen visit">Book a kitchen visit</a></li>
+          <li><a href="#platforms">Delivery partners</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <p class="footer-head">Contact</p>
+        <ul class="footer-contact">
+          <li><span>WhatsApp</span><a href="#" data-contact="whatsapp">+91 77748 14531</a></li>
+          <li><span>Phone</span><a href="#" data-contact="phone">[+91 phone number]</a></li>
+          <li><span>Email</span><a href="#" data-contact="email">[email address]</a></li>
+          <li><span>Office</span>TMB Venture India LLP<br />Pune, Maharashtra, India</li>
+        </ul>
+        <ul class="footer-social" id="footer-social" aria-label="Social media">
+          <li><a href="#" data-social="instagram" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#" data-social="facebook" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="#" data-social="youtube" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
       <p class="legal">Franchise opportunities are subject to location evaluation, business suitability and company approval. Business performance, sales and returns are not guaranteed. All franchise terms are governed by the final agreement.</p>
-      <p class="legal legal-copy">© <span id="year">2026</span> TMB Venture India LLP. The Magic Bottle™.</p>
+      <div class="footer-bottom-row">
+        <p>© <span id="year">2026</span> TMB Venture India LLP. The Magic Bottle™. All rights reserved.</p>
+        <a class="to-top" href="#top">Back to top</a>
+      </div>
     </div>
   </footer>
 

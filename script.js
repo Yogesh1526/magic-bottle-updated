@@ -2,7 +2,7 @@
 //  THE MAGIC BOTTLE — edit your details here
 // ═════════════════════════════════════════════════════════════
 const SITE = {
-  whatsapp:  '910000000000',        // country code + number, digits only (e.g. 919876543210)
+  whatsapp:  '917774814531',        // country code + number, digits only (e.g. 919876543210)
   phone:     '+91 00000 00000',     // shown on the page and used by "Call us"
   email:     'hello@example.com',
   instagram: '',                    // full links; empty ones are hidden
@@ -23,10 +23,6 @@ const SITE = {
   // Example: { text: 'The team helped us at every step of the setup.', name: 'Rahul P.', type: 'Franchise partner', place: 'Pune', rating: 5 },
   reviews: [
   ],
-
-  // Hero product photos (square works best), e.g. 'assets/food/kitkat-shake.jpg'.
-  // While empty, a drawn illustration is shown.
-  photos: { kitkat: '', burger: '', fries: '' },
 };
 
 // ═════════════════════════════════════════════════════════════
@@ -54,6 +50,9 @@ $$('[data-social]').forEach(a => {
   const url = SITE[a.dataset.social];
   if (url) a.href = url; else a.closest('li').remove();
 });
+// hide the social row until at least one link is set
+const socialRow = $('#footer-social');
+if (socialRow && !socialRow.children.length) socialRow.remove();
 $('#year').textContent = new Date().getFullYear();
 
 // Mobile navigation
@@ -68,46 +67,43 @@ toggle.addEventListener('click', () => setMenu(!list.classList.contains('open'))
 list.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-// Food illustrations (used until real photos are added)
-const ART = {
-  kitkat: `<svg viewBox="0 0 120 160" aria-hidden="true" class="food-art">
-    <rect x="44" y="6" width="32" height="14" rx="3" fill="#E00503"/>
-    <path d="M46 20h28v12c14 6 22 18 22 32v70a18 18 0 0 1-18 18H42a18 18 0 0 1-18-18V64c0-14 8-26 22-32z" fill="#fff" stroke="#3A1C12" stroke-width="3"/>
-    <path d="M27 74h66v60a15 15 0 0 1-15 15H42a15 15 0 0 1-15-15z" fill="#8A5234"/>
-    <path d="M27 74c8 6 14 0 22 4s14 6 22 0 14-6 22 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
-    <g fill="#C0392B"><rect x="38" y="86" width="9" height="5" rx="1"/><rect x="64" y="130" width="10" height="5" rx="1"/><rect x="74" y="92" width="8" height="5" rx="1"/></g>
-    <rect x="36" y="100" width="48" height="24" rx="4" fill="#E00503"/>
-    <text x="60" y="116" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="11" fill="#fff">MAGIC</text>
-  </svg>`,
-  burger: `<svg viewBox="0 0 160 140" aria-hidden="true" class="food-art">
-    <path d="M22 62c0-26 26-42 58-42s58 16 58 42z" fill="#E2A24C" stroke="#3A1C12" stroke-width="3"/>
-    <g fill="#FFF3D6"><ellipse cx="58" cy="38" rx="4" ry="2.4"/><ellipse cx="82" cy="32" rx="4" ry="2.4"/><ellipse cx="104" cy="42" rx="4" ry="2.4"/><ellipse cx="74" cy="48" rx="4" ry="2.4"/></g>
-    <path d="M16 68c10-8 18 6 28-2s18 6 28-2 18 6 28-2 18 6 28-2 14 4 16 4v4H16z" fill="#6CBF4E"/>
-    <path d="M20 72h120l-8 14H28z" fill="#FFC94A"/>
-    <rect x="18" y="84" width="124" height="18" rx="9" fill="#5A2E1C" stroke="#3A1C12" stroke-width="3"/>
-    <path d="M22 104h116v6c0 12-10 18-22 18H44c-12 0-22-6-22-18z" fill="#E2A24C" stroke="#3A1C12" stroke-width="3"/>
-  </svg>`,
-  fries: `<svg viewBox="0 0 140 160" aria-hidden="true" class="food-art">
-    <g fill="#FFC94A" stroke="#3A1C12" stroke-width="2.5">
-      <rect x="34" y="22" width="12" height="70" rx="2" transform="rotate(-10 40 57)"/>
-      <rect x="52" y="12" width="12" height="80" rx="2" transform="rotate(-3 58 52)"/>
-      <rect x="70" y="14" width="12" height="78" rx="2" transform="rotate(4 76 53)"/>
-      <rect x="88" y="24" width="12" height="68" rx="2" transform="rotate(11 94 58)"/>
-    </g>
-    <path d="M30 52c8 8 18 2 24 8s16 4 22-2 16-6 22 2 10 2 12-4l-2 14H30z" fill="#FFF3D6" stroke="#3A1C12" stroke-width="2.5"/>
-    <g fill="#6CBF4E"><circle cx="48" cy="58" r="2.5"/><circle cx="72" cy="56" r="2.5"/><circle cx="92" cy="60" r="2.5"/></g>
-    <path d="M24 66h92l-10 78a8 8 0 0 1-8 7H42a8 8 0 0 1-8-7z" fill="#E00503" stroke="#3A1C12" stroke-width="3"/>
-    <rect x="44" y="96" width="52" height="24" rx="4" fill="#fff"/>
-    <text x="70" y="112" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="11" fill="#E00503">MAGIC</text>
-  </svg>`,
-};
-$$('[data-photo]').forEach(box => {
-  const key = box.dataset.photo;
-  const title = box.closest('.best-card').querySelector('h3').textContent;
-  box.innerHTML = SITE.photos[key]
-    ? `<img src="${esc(SITE.photos[key])}" alt="${esc(title)}" loading="lazy" />`
-    : ART[key];
-});
+// Home page banner slider: fades every 6 seconds, progress bars show timing
+(function () {
+  const slides = $$('.hero-slide');
+  const bar = $('#hero-dots');
+  const hero = $('.hero');
+  const DURATION = 6000;
+  hero.style.setProperty('--slide-time', DURATION + 'ms');
+  if (slides.length < 2) { bar.remove(); return; }
+  bar.innerHTML = slides.map((_, i) => `<button type="button" class="hero-tab" role="tab" aria-label="Banner ${i + 1}"><span></span></button>`).join('');
+  const tabs = $$('.hero-tab', bar);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i = 0, timer;
+  const show = n => {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => s.classList.toggle('is-active', k === i));
+    hero.style.setProperty('--wash', getComputedStyle(slides[i]).getPropertyValue('--slide-bg'));
+    tabs.forEach((t, k) => {
+      t.setAttribute('aria-selected', String(k === i));
+      t.classList.remove('run'); void t.offsetWidth;          // restart the fill animation
+      if (k === i && !reduce) t.classList.add('run');
+    });
+    const next = slides[(i + 1) % slides.length].querySelector('img');
+    if (next.loading === 'lazy') next.loading = 'eager';
+  };
+  const restart = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => { if (!document.hidden) show(i + 1); }, DURATION); };
+  tabs.forEach((t, k) => t.addEventListener('click', () => { show(k); restart(); }));
+  show(0); restart();
+})();
+
+// Header: transparent over the banner, solid once the page scrolls
+(function () {
+  const header = $('.site-header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 24 || list.classList.contains('open'));
+  window.addEventListener('scroll', onScroll, { passive: true });
+  toggle.addEventListener('click', onScroll);
+  onScroll();
+})();
 
 // Delivery platform logos: put official logo files in assets/platforms/
 // named swiggy, zomato, toing, ownly, magicpin (.svg, .png, .webp or .jpg).
